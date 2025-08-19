@@ -1,0 +1,170 @@
+/* Hero Section */
+.hero {
+  background: url("/img/img_big_hero.jpg") center/cover no-repeat;
+  height: 100vh;
+}
+
+/* Bigger Card Styling */
+.custom-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+}
+.custom-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Section Headings */
+h2 {
+  font-weight: 700;
+}
+
+/* Force all cards to have equal height */
+.custom-card,
+.vastu-card {
+  height: 100%; /* Full column height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensure images inside cards have the same height */
+.custom-card img,
+.vastu-card img {
+  height: 400px;          /* fixed image height */
+  object-fit: cover;      /* crops without stretching */
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+/* Make card body take equal space */
+.custom-card .card-body,
+.vastu-card .card-body {
+  flex-grow: 1;          /* stretch body to fill */
+  display: flex;
+  align-items: center;   /* center text vertically */
+  justify-content: center;
+  text-align: center;
+}
+
+/* NewProducts styple */
+.small-card {
+  max-width: 450px;   /* set a max width */
+  margin: 0 auto;     /* center the card */
+}
+.small-card img {
+  height: 400px;      /* control image height */
+  object-fit: cover;  /* keep image proportional */
+}
+
+/* Portfolio Grid Cards */
+.portfolio-card {
+  height: 400px;             /* fix height */
+  display: flex;
+  flex-direction: column;
+}
+
+.portfolio-card img {
+  height: 400px;             /* same height for all images */
+  object-fit: cover;         /* crop nicely */
+}
+
+.portfolio-card .card-body {
+  flex-grow: 1;              /* make body stretch */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Testimonial Images-------------------------------------- */
+/* Testimonial Images */
+
+.testimonial-card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Image wrapper */
+.testimonial-img-wrapper {
+  width: 100%;
+  height: 220px; /* increase/decrease height as needed */
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+/* Image itself */
+.testimonial-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* crop edges, keep ratio */
+  display: block;
+  border-radius: 0;
+}
+
+/* Card body pushes text equally */
+.testimonial-card .card-body {
+  flex: 1; /* makes all cards equal height */
+  display: flex;
+  flex-direction: column;
+}
+/*  Team styple */
+/* Team Section */
+.team-card {
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Team Image */
+.team-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Name */
+.team-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+/* Role */
+.team-role {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+
+
+
+
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+  }
+}
